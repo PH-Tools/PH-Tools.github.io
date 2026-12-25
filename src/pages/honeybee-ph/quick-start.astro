@@ -35,6 +35,14 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     </p>
     <img src="/img/quick-start/basic_honeybee_to_HBJSON.png" alt="Write Honeybee model to HBJSON" />
 
+    <div class="callout">
+      <strong>Large models:</strong> Leave the <code>indent_</code> input on "HB Dump Objects" empty.
+      Indentation only makes the file easier to read as text. It does not change the model, but it can
+      make the file several times larger. One multifamily model of about 300 HB Rooms was 84 MB with
+      indentation and 21 MB without. Avoid saving large models with "HB Object to String", which
+      always adds indentation.
+    </div>
+
     <h2>3a. HBJSON &rarr; WUFI-Passive</h2>
     <p>
       Now bring in Honeybee-PH. Drop the "HBPH - Write WUFI XML" component onto the canvas.
