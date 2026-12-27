@@ -43,6 +43,14 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
       always adds indentation.
     </div>
 
+    <div class="callout warning">
+      <strong>Trees and neighboring buildings:</strong> Join the faces of each tree or building
+      into one Rhino mesh, and connect it to the <code>_geo</code> input on "HB Shade". Each mesh is saved
+      as one object instead of one Shade for every face, so the file is much smaller. This needs <strong>PHX 2.1.44 or later</strong>. Earlier
+      versions leave mesh shading out of the export without a warning, so run the latest
+      <a href="/honeybee-ph/install/">installer</a> first.
+    </div>
+
     <h2>3a. HBJSON &rarr; WUFI-Passive</h2>
     <p>
       Now bring in Honeybee-PH. Drop the "HBPH - Write WUFI XML" component onto the canvas.
